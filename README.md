@@ -1,9 +1,6 @@
-# 🏥 MedAssist AI — LLM Medical Chatbot
+# 🏥 MedAssist AI — Multi-Agent Corrective RAG Medical Assistant
 
-**A Multi-Agent RAG-based Medical Knowledge Assistant**
-
-> Mini Project (MP2911) | Karunya Institute of Technology and Sciences
-> Division of Data Science and Cyber Security | Semester VI
+**Multi-agent Corrective Retrieval-Augmented Generation (RAG) medical knowledge assistant with multimodal Gemini Vision symptom analysis, ChromaDB citations, and PII safety guardrails.**
 
 ## 🌟 Features
 
@@ -57,8 +54,8 @@ The app will open in your browser at `http://localhost:8501`
 
 ## 📁 Project Structure
 
-```
-Mini Project/
+```text
+medassist-ai-rag/
 ├── app.py                  # Main Streamlit application
 ├── config.py               # Configuration & constants
 ├── requirements.txt        # Python dependencies
